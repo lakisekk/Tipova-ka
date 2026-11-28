@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:42:41Z",
+ "updated": "2026-11-28T23:38:10Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -393,7 +393,9 @@
    "home": "Hradec",
    "away": "Bohemians",
    "date": "2026-11-28",
-   "time": "18:00"
+   "time": "18:00",
+   "hs": 1,
+   "as": 2
   },
   {
    "round": 16,
