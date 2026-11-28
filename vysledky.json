@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T19:49:48Z",
+ "updated": "2026-11-28T18:42:41Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -375,14 +375,18 @@
    "home": "Boleslav",
    "away": "Olomouc",
    "date": "2026-11-28",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 3,
+   "as": 2
   },
   {
    "round": 16,
    "home": "Teplice",
    "away": "Liberec",
    "date": "2026-11-28",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 2,
+   "as": 2
   },
   {
    "round": 16,
