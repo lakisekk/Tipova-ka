@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:28:13Z",
+ "updated": "2026-11-29T19:02:30Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -94,14 +94,6 @@
   },
   {
    "round": 12,
-   "home": "Liberec",
-   "away": "Baník",
-   "date": "2026-10-24",
-   "time": "15:00",
-   "post": true
-  },
-  {
-   "round": 12,
    "home": "Zbrojovka",
    "away": "Bohemians",
    "date": "2026-10-24",
@@ -144,6 +136,14 @@
    "time": "13:00",
    "hs": 1,
    "as": 2
+  },
+  {
+   "round": 12,
+   "home": "Liberec",
+   "away": "Baník",
+   "date": "2026-12-02",
+   "time": "18:00",
+   "post": true
   },
   {
    "round": 13,
@@ -411,21 +411,27 @@
    "home": "Zlín",
    "away": "Sparta",
    "date": "2026-11-29",
-   "time": "18:00"
+   "time": "18:00",
+   "hs": 0,
+   "as": 3
   },
   {
    "round": 16,
    "home": "Jablonec",
    "away": "Pardubice",
    "date": "2026-11-29",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 1,
+   "as": 0
   },
   {
    "round": 16,
    "home": "Zbrojovka",
    "away": "Plzeň",
    "date": "2026-11-29",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 0,
+   "as": 0
   },
   {
    "round": 17,
