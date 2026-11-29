@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:38:10Z",
+ "updated": "2026-11-29T15:28:13Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -402,7 +402,9 @@
    "home": "Slavia",
    "away": "Baník",
    "date": "2026-11-29",
-   "time": "13:00"
+   "time": "13:00",
+   "hs": 3,
+   "as": 2
   },
   {
    "round": 16,
