@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:06:39Z",
+ "updated": "2026-12-04T19:38:17Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -439,7 +439,9 @@
    "home": "Pardubice",
    "away": "Slavia",
    "date": "2026-12-04",
-   "time": "17:00"
+   "time": "17:00",
+   "hs": 0,
+   "as": 1
   },
   {
    "round": 17,
