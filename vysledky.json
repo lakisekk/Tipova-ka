@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:38:17Z",
+ "updated": "2026-12-05T19:08:59Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -448,28 +448,36 @@
    "home": "Sparta",
    "away": "Boleslav",
    "date": "2026-12-05",
-   "time": "18:00"
+   "time": "18:00",
+   "hs": 2,
+   "as": 2
   },
   {
    "round": 17,
    "home": "Liberec",
    "away": "Zbrojovka",
    "date": "2026-12-05",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 0,
+   "as": 0
   },
   {
    "round": 17,
    "home": "Slovácko",
    "away": "Jablonec",
    "date": "2026-12-05",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 1,
+   "as": 2
   },
   {
    "round": 17,
    "home": "Olomouc",
    "away": "Artis",
    "date": "2026-12-05",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 3,
+   "as": 0
   },
   {
    "round": 17,
