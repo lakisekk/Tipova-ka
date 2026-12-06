@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:35:03Z",
+ "updated": "2026-12-06T19:05:50Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -484,14 +484,18 @@
    "home": "Plzeň",
    "away": "Teplice",
    "date": "2026-12-06",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 3,
+   "as": 2
   },
   {
    "round": 17,
    "home": "Baník",
    "away": "Hradec",
    "date": "2026-12-06",
-   "time": "18:00"
+   "time": "18:00",
+   "hs": 0,
+   "as": 1
   },
   {
    "round": 17,
