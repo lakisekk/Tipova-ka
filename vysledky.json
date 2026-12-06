@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:08:59Z",
+ "updated": "2026-12-06T15:35:03Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -498,7 +498,9 @@
    "home": "Bohemians",
    "away": "Zlín",
    "date": "2026-12-06",
-   "time": "13:00"
+   "time": "13:00",
+   "hs": 4,
+   "as": 1
   },
   {
    "round": 18,
