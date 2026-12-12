@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:05:50Z",
+ "updated": "2026-12-12T22:00:09Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -511,21 +511,27 @@
    "home": "Boleslav",
    "away": "Pardubice",
    "date": "2026-12-12",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 1,
+   "as": 1
   },
   {
    "round": 18,
    "home": "Hradec",
    "away": "Zbrojovka",
    "date": "2026-12-12",
-   "time": "18:00"
+   "time": "18:00",
+   "hs": 1,
+   "as": 2
   },
   {
    "round": 18,
    "home": "Artis",
    "away": "Baník",
    "date": "2026-12-12",
-   "time": "15:00"
+   "time": "15:00",
+   "hs": 1,
+   "as": 4
   },
   {
    "round": 18,
