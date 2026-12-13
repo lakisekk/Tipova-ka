@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:00:09Z",
+ "updated": "2026-12-13T21:23:44Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -538,7 +538,9 @@
    "home": "Slavia",
    "away": "Liberec",
    "date": "2026-12-13",
-   "time": "18:00"
+   "time": "18:00",
+   "hs": 1,
+   "as": 2
   },
   {
    "round": 18,
@@ -552,7 +554,9 @@
    "home": "Olomouc",
    "away": "Slovácko",
    "date": "2026-12-13",
-   "time": "13:00"
+   "time": "13:00",
+   "hs": 1,
+   "as": 2
   },
   {
    "round": 18,
