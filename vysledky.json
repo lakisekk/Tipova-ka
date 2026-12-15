@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:23:44Z",
+ "updated": "2026-12-15T01:26:55Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -570,7 +570,9 @@
    "home": "Teplice",
    "away": "Sparta",
    "date": "2026-12-14",
-   "time": "19:00"
+   "time": "19:00",
+   "hs": 3,
+   "as": 1
   },
   {
    "round": 19,
