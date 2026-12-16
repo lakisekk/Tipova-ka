@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:26:55Z",
+ "updated": "2026-12-16T02:14:47Z",
  "source": "TheSportsDB · Czech First League",
  "results": [
   {
@@ -547,7 +547,8 @@
    "home": "Jablonec",
    "away": "Bohemians",
    "date": "2026-12-13",
-   "time": "15:00"
+   "time": "15:00",
+   "post": true
   },
   {
    "round": 18,
@@ -563,7 +564,8 @@
    "home": "Zlín",
    "away": "Plzeň",
    "date": "2026-12-14",
-   "time": "17:00"
+   "time": "17:00",
+   "post": true
   },
   {
    "round": 18,
